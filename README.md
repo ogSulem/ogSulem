@@ -1,11 +1,16 @@
-<p align="center"><img src="./assets/profile-header.svg" alt="Sulem — Software Developer" width="100%" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
+    <img src="./assets/profile-header.svg" alt="Sulem — Software Developer" width="100%" />
+  </picture>
+</p>
 <p align="right"><strong>Русский</strong> · <a href="./README.en.md">English ↗</a></p>
 
 <p align="center"><a href="#привет-я-sulem">Обо мне</a> · <a href="#инструменты">Стек</a> · <a href="#избранные-проекты">Проекты</a> · <a href="#медиа-и-эксперименты">Медиа</a> · <a href="#активность">Активность</a></p>
 
 # Привет, я Sulem.
 
-**Разработчик из Казани.** Мне нравится создавать вещи, которые работают за пределами одного экрана: сервисы, инструменты автоматизации, веб-приложения и иногда игры.
+**Разработчик.** Мне нравится создавать вещи, которые работают за пределами одного экрана: сервисы, инструменты автоматизации, веб-приложения и иногда игры.
 
 В проектах мне интересна вся система: как устроена серверная часть, что происходит с данными, насколько удобен интерфейс и как всё это запустить. Поэтому в моих репозиториях можно встретить и .NET с микросервисами, и Python с ML, и 3D в браузере.
 
@@ -56,7 +61,7 @@
 - **[LifeOS](https://github.com/ogSulem/LifeOS)** — Личный Telegram-ассистент для целей, привычек, заметок, планов и аналитики дня. Всё в одном обновляемом интерфейсе.
 - **[Pulse](https://github.com/ogSulem/pulse)** — Конвейер коротких видео: сценарии, рендер, публикация и аналитика. Не просто генератор, а проект автоматизации всего рабочего процесса.
 - **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — Интерактивный конструктор каркасных домов: 3D-модель, спецификация, оптимизация раскроя и смета.
-- **[Start of End](https://github.com/ogSulem/projects)** — Экспериментальная сюжетная браузерная игра в киберпанк-Казани с собственным миром, персонажами и игровой концепцией.
+- **[Start of End](https://github.com/ogSulem/projects)** — Экспериментальная сюжетная браузерная игра в футуристическом мире с собственным сюжетом, персонажами и игровой концепцией.
 - **[TrainingHub](https://github.com/ogSulem/traininghub)** — Enterprise-MVP учебной платформы: API Gateway, событийная архитектура, PostgreSQL, Redis, RabbitMQ и Blazor.
 
 **Ещё из моих работ:** [EMZ View](https://github.com/ogSulem/EmzView) (рекомендательные алгоритмы), [NeuroTrack](https://github.com/ogSulem/Focus) (аналитика продуктивности), [Nyton](https://github.com/ogSulem/ege-physics-bot) (ИИ-репетитор по физике), [Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools) (автоматизация почты).
@@ -67,9 +72,9 @@
 
 ### Start of End · Мир игры
 
-<a href="https://github.com/ogSulem/projects"><img src="https://raw.githubusercontent.com/ogSulem/projects/main/assets/kazan_2033_keyart.png" alt="Концепт-арт киберпанк-Казани 2033 для Start of End" width="100%" /></a>
+<a href="https://github.com/ogSulem/projects"><img src="https://raw.githubusercontent.com/ogSulem/projects/main/assets/digital_flow.png" alt="Концепт-арт цифрового мира Start of End" width="100%" /></a>
 
-*Концепт-арт киберпанк-Казани, не скриншот игрового процесса.*
+*Концепт-арт вымышленного цифрового мира, не скриншот игрового процесса.*
 
 <details>
 <summary><strong>Pulse · примеры рендера вертикальных видео</strong></summary>
@@ -80,11 +85,11 @@
 </p>
 </details>
 
-<details>
-<summary><strong>Nyton · пример интерфейса AI-репетитора</strong></summary>
-<br/>
-<p align="center"><a href="https://github.com/ogSulem/ege-physics-bot"><img src="https://raw.githubusercontent.com/ogSulem/ege-physics-bot/main/screenshots/buttons.jpg" alt="Меню Telegram-бота Nyton" width="240" /></a></p>
-</details>
+### Nameless и LifeOS · как устроены идеи
+
+<p align="center"><img src="./assets/profile-bot-lab.svg" alt="Концептуальная схема Nameless: пользователь, поиск собеседника и чат; LifeOS: запись, план, обзор" width="100%" /></p>
+
+*Авторская визуализация двух сценариев, не скриншоты интерфейса.*
 
 ## Активность
 

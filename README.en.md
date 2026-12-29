@@ -1,11 +1,16 @@
-<p align="center"><img src="./assets/profile-header.svg" alt="Sulem — Software Developer" width="100%" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
+    <img src="./assets/profile-header.svg" alt="Sulem — Software Developer" width="100%" />
+  </picture>
+</p>
 <p align="right"><a href="./README.md">Русский ↗</a> · <strong>English</strong></p>
 
 <p align="center"><a href="#hi-im-sulem">About</a> · <a href="#tools">Stack</a> · <a href="#selected-projects">Projects</a> · <a href="#media--experiments">Media</a> · <a href="#activity">Activity</a></p>
 
 # Hi, I'm Sulem.
 
-**Software developer from Kazan.** I like building things that live beyond a single screen: services, automation tools, web applications and the occasional game.
+**Software developer.** I like building things that live beyond a single screen: services, automation tools, web applications and the occasional game.
 
 I'm interested in the whole system: how the backend works, where the data goes, how the interface feels and how to get it running. That's why my repositories span .NET microservices, Python ML and 3D in the browser.
 
@@ -56,7 +61,7 @@ Outside coding, I enjoy music and electronics. I like understanding how things w
 - **[LifeOS](https://github.com/ogSulem/LifeOS)** — A Telegram life-management assistant with goals, habits, notes, daily plans and analytics in a single updating interface.
 - **[Pulse](https://github.com/ogSulem/pulse)** — A short-video pipeline covering scripts, rendering, publishing and analytics. An experiment in automating an entire workflow.
 - **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — An interactive timber-frame house designer with 3D models, material lists, cut optimization and estimates.
-- **[Start of End](https://github.com/ogSulem/projects)** — An experimental narrative browser game set in cyberpunk Kazan, with its own world, characters and game concept.
+- **[Start of End](https://github.com/ogSulem/projects)** — An experimental narrative browser game set in a futuristic fictional world, with its own characters and game concept.
 - **[TrainingHub](https://github.com/ogSulem/traininghub)** — An enterprise-stack learning platform MVP with an API gateway, event-driven architecture, PostgreSQL, Redis, RabbitMQ and Blazor.
 
 **More of my work:** [EMZ View](https://github.com/ogSulem/EmzView) (recommendation algorithms), [NeuroTrack](https://github.com/ogSulem/Focus) (productivity analytics), [Nyton](https://github.com/ogSulem/ege-physics-bot) (AI physics tutor), [Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools) (email automation).
@@ -67,9 +72,9 @@ Outside coding, I enjoy music and electronics. I like understanding how things w
 
 ### Start of End · The game world
 
-<a href="https://github.com/ogSulem/projects"><img src="https://raw.githubusercontent.com/ogSulem/projects/main/assets/kazan_2033_keyart.png" alt="Concept art of cyberpunk Kazan in 2033 for Start of End" width="100%" /></a>
+<a href="https://github.com/ogSulem/projects"><img src="https://raw.githubusercontent.com/ogSulem/projects/main/assets/digital_flow.png" alt="Concept art of the digital world in Start of End" width="100%" /></a>
 
-*Cyberpunk Kazan concept art, not a gameplay screenshot.*
+*Concept art of a fictional digital world, not a gameplay screenshot.*
 
 <details>
 <summary><strong>Pulse · vertical video rendering examples</strong></summary>
@@ -80,11 +85,11 @@ Outside coding, I enjoy music and electronics. I like understanding how things w
 </p>
 </details>
 
-<details>
-<summary><strong>Nyton · AI tutor interface example</strong></summary>
-<br/>
-<p align="center"><a href="https://github.com/ogSulem/ege-physics-bot"><img src="https://raw.githubusercontent.com/ogSulem/ege-physics-bot/main/screenshots/buttons.jpg" alt="Nyton Telegram bot menu" width="240" /></a></p>
-</details>
+### Nameless & LifeOS · project concepts
+
+<p align="center"><img src="./assets/profile-bot-lab.svg" alt="Conceptual diagram of Nameless matchmaking and chat, and LifeOS capture, plan and review" width="100%" /></p>
+
+*Illustration of the two workflows, not interface screenshots.*
 
 ## Activity
 
