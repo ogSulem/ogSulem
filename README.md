@@ -1,19 +1,37 @@
-# Hi, I'm Sulem
+<picture>
+  <img src="./assets/profile-header.svg" alt="Sulem — Backend, Automation, Embedded" width="100%" />
+</picture>
 
-I'm a software developer interested in backend development, automation and embedded systems.
+## Hey, I'm Sulem.
 
-I enjoy building things I can actually use: web applications, Telegram bots, small utilities and electronics projects.
+I'm a software developer. Most of my side projects start with something I wish I could automate, improve, or build myself.
+
+I work on backend services, web applications and Telegram bots, and I like experimenting with electronics and machine learning.
 
 ## Selected projects
 
-- [NeuroTrack](https://github.com/ogSulem/Focus) — a productivity app for planning tasks, tracking habits and understanding how you spend your time.
-- [EMZ View](https://github.com/ogSulem/EmzView) — a movie and TV recommendation system with a web interface and Telegram bot.
-- [LifeOS](https://github.com/ogSulem/LifeOS) — a Telegram assistant for notes, goals, habits and daily planning.
-- [NovoStroy](https://github.com/ogSulem/NovoStroy) — a web app for designing timber-frame houses in 3D and calculating materials.
+| Project | What it does |
+| :--- | :--- |
+| **[NeuroTrack](https://github.com/ogSulem/Focus)** | Task planning, habit tracking and productivity analytics. <br> `Next.js` · `NestJS` · `PostgreSQL` |
+| **[EMZ View](https://github.com/ogSulem/EmzView)** | Movie and TV recommendations on the web and in Telegram. <br> `React` · `Node.js` · `Python ML` |
+| **[LifeOS](https://github.com/ogSulem/LifeOS)** | A Telegram assistant for notes, goals, habits and daily planning. |
+| **[NovoStroy](https://github.com/ogSulem/NovoStroy)** | A 3D timber-frame house designer with material estimates and cutting plans. |
+| **[Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)** | A Python toolkit for working with Gmail and automating email workflows. |
 
-## Tech stack
+## My toolbox
 
-- **Backend:** Python, C# / .NET, Node.js, FastAPI, NestJS
-- **Frontend:** TypeScript, React, Next.js
-- **Data & tools:** PostgreSQL, MongoDB, Docker, Linux, Git
-- **Also interested in:** C, C++, ESP32, STM32, machine learning and 3D on the web
+**Backend**  
+`Python` · `C# / .NET` · `Node.js` · `FastAPI` · `NestJS`
+
+**Web**  
+`TypeScript` · `React` · `Next.js`
+
+**Infrastructure & data**  
+`Linux` · `Docker` · `PostgreSQL` · `MongoDB` · `Git`
+
+**Things I enjoy exploring**  
+`C/C++` · `ESP32` · `STM32` · `Machine learning` · `Web 3D`
+
+---
+
+[Browse my repositories ↗](https://github.com/ogSulem?tab=repositories)
