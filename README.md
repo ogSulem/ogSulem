@@ -1,37 +1,39 @@
-<picture>
+<p align="center">
   <img src="./assets/profile-header.svg" alt="Sulem — Backend, Automation, Embedded" width="100%" />
-</picture>
+</p>
 
-## Hey, I'm Sulem.
+<p align="right"><strong>Русский</strong> · <a href="./README.en.md">English ↗</a></p>
 
-I'm a software developer. Most of my side projects start with something I wish I could automate, improve, or build myself.
+## Привет, я Sulem 👋
 
-I work on backend services, web applications and Telegram bots, and I like experimenting with electronics and machine learning.
+Разработчик. В основном пишу веб-сервисы, ботов и инструменты для автоматизации. Мне нравится превращать простые идеи в приложения, которыми действительно удобно пользоваться.
 
-## Selected projects
+В свободное время экспериментирую с микроконтроллерами, машинным обучением и 3D-графикой.
 
-| Project | What it does |
-| :--- | :--- |
-| **[NeuroTrack](https://github.com/ogSulem/Focus)** | Task planning, habit tracking and productivity analytics. <br> `Next.js` · `NestJS` · `PostgreSQL` |
-| **[EMZ View](https://github.com/ogSulem/EmzView)** | Movie and TV recommendations on the web and in Telegram. <br> `React` · `Node.js` · `Python ML` |
-| **[LifeOS](https://github.com/ogSulem/LifeOS)** | A Telegram assistant for notes, goals, habits and daily planning. |
-| **[NovoStroy](https://github.com/ogSulem/NovoStroy)** | A 3D timber-frame house designer with material estimates and cutting plans. |
-| **[Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)** | A Python toolkit for working with Gmail and automating email workflows. |
+## Мои проекты
 
-## My toolbox
+<p align="center">
+  <a href="https://github.com/ogSulem/Focus"><img src="./assets/profile-neurotrack.svg" alt="NeuroTrack" width="320" /></a>
+  <a href="https://github.com/ogSulem/EmzView"><img src="./assets/profile-emz.svg" alt="EMZ View" width="320" /></a>
+  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos.svg" alt="LifeOS" width="320" /></a>
+  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy.svg" alt="NovoStroy" width="320" /></a>
+</p>
 
-**Backend**  
-`Python` · `C# / .NET` · `Node.js` · `FastAPI` · `NestJS`
+- **[NeuroTrack](https://github.com/ogSulem/Focus)** — Планирование задач, трекер привычек и аналитика продуктивности.
+- **[EMZ View](https://github.com/ogSulem/EmzView)** — Гибридные рекомендации фильмов и сериалов в вебе и Telegram.
+- **[LifeOS](https://github.com/ogSulem/LifeOS)** — Помощник для заметок, целей, привычек и планов на день.
+- **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — 3D-конструктор каркасных домов, раскрой и расчёт материалов.
+- **[Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)** — набор инструментов на Python для работы с Gmail и автоматизации почты.
 
-**Web**  
-`TypeScript` · `React` · `Next.js`
+### Технологии, с которыми работаю
 
-**Infrastructure & data**  
-`Linux` · `Docker` · `PostgreSQL` · `MongoDB` · `Git`
+| Backend | Frontend | Data & DevOps |
+| :--- | :--- | :--- |
+| `Python` · `C#/.NET` · `Node.js` | `TypeScript` · `React` · `Next.js` | `PostgreSQL` · `MongoDB` · `Docker` · `Linux` |
+| `FastAPI` · `NestJS` | `Vite` | `Git` · `GitHub Actions` |
 
-**Things I enjoy exploring**  
-`C/C++` · `ESP32` · `STM32` · `Machine learning` · `Web 3D`
+**Изучаю и экспериментирую:** `C/C++` · `ESP32` · `STM32` · `ML` · `Web 3D`
 
 ---
 
-[Browse my repositories ↗](https://github.com/ogSulem?tab=repositories)
+[Все репозитории ↗](https://github.com/ogSulem?tab=repositories)
