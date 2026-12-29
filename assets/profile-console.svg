@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" aria-labelledby="title">
+<title id="title">Sulem's developer console: software, automation, creative coding, electronics and music</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e1626"/><stop offset="1" stop-color="#17223a"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="243" rx="18" fill="url(#b)" stroke="#37445f" stroke-width="1.5"/>
+<path d="M1 43H959" stroke="#34415b"/>
+<circle cx="23" cy="22" r="5" fill="#f87171"/><circle cx="41" cy="22" r="5" fill="#fbbf24"/><circle cx="59" cy="22" r="5" fill="#34d399"/>
+<text x="84" y="28" fill="#a5b4cf" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15">sulem@dev:~</text>
+<text x="29" y="79" fill="#67e8f9" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="700">$ whoami</text>
+<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20">
+<text x="29" y="116" fill="#a78bfa">focus</text><text x="206" y="116" fill="#e2e8f0">backend / automation / AI</text>
+<text x="29" y="148" fill="#a78bfa">experiments</text><text x="206" y="148" fill="#e2e8f0">embedded systems / games / 3D</text>
+<text x="29" y="180" fill="#a78bfa">off the clock</text><text x="206" y="180" fill="#e2e8f0">music / electronics</text>
+<text x="29" y="216" fill="#67e8f9">$</text><rect x="52" y="199" width="12" height="19" rx="2" fill="#67e8f9"/>
+</g>
+<rect x="734" y="68" width="198" height="151" rx="12" fill="#18253d" stroke="#394a69"/>
+<g fill="none" stroke-linecap="round" stroke-width="3"><path d="M753 155l28-28 19 18 32-43 26 33 53-50" stroke="#67e8f9"/><path d="M753 186h157m-157-35v35" stroke="#475975" stroke-dasharray="2 6"/></g>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#a5b4cf"><text x="751" y="91">SIDE PROJECTS</text><text x="751" y="207">BUILD / LEARN</text></g>
+</svg>
