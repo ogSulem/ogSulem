@@ -1,83 +1,72 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
-    <img src="./assets/profile-header.svg" alt="Sulem — Software Developer" width="100%" />
+    <img src="./assets/profile-header.svg" alt="Sulem — Software developer" width="100%" />
   </picture>
 </p>
-<p align="right"><strong>Русский</strong> · <a href="./README.en.md">English ↗</a></p>
 
-<p align="center"><a href="#привет-я-sulem">Обо мне</a> · <a href="#инструменты">Стек</a> · <a href="#избранные-проекты">Проекты</a> · <a href="#медиа-и-эксперименты">Медиа</a> · <a href="#активность">Активность</a></p>
+<p align="right"><strong>Русский</strong> · <a href="./README.en.md">English ↗</a></p>
 
 # Привет, я Sulem.
 
-**Разработчик.** Мне нравится создавать вещи, которые работают за пределами одного экрана: сервисы, инструменты автоматизации, веб-приложения и иногда игры.
+Пишу backend, ботов и автономные инструменты. Если какую-то задачу приходится выполнять снова и снова, мне интересно превратить её в приложение, которое делает это удобнее.
 
-В проектах мне интересна вся система: как устроена серверная часть, что происходит с данными, насколько удобен интерфейс и как всё это запустить. Поэтому в моих репозиториях можно встретить и .NET с микросервисами, и Python с ML, и 3D в браузере.
+Люблю разбираться в системе целиком: API, данные, интерфейс, развёртывание. В свободное время переключаюсь на машинное обучение, игровые механики, электронику и музыку.
 
-### Что меня сейчас увлекает
+**Сейчас интересуют:** архитектура приложений, AI-автоматизация, интерактивный веб и микроконтроллеры.
 
-- **Backend и архитектура** — API, очереди, базы данных, интеграции и инфраструктура.
-- **Автоматизация и ИИ** — системы, которые берут на себя повторяющиеся задачи, обработку данных и творческие процессы.
-- **Разработка продуктов** — от идеи до интерфейса, интерактивной графики и работающего приложения.
-
-Вне кода люблю музыку и электронику. Интересно не просто знать, как что-то устроено, а попробовать сделать это самому.
-
-<p align="center"><img src="./assets/profile-console.svg" alt="Терминал Sulem: backend, автоматизация, ML, игры, электроника и музыка" width="100%" /></p>
-
-## Инструменты
-
-<p align="center">
-  <img src="./assets/badges/python.png" alt="python" />
-  <img src="./assets/badges/csharp.png" alt="csharp" />
-  <img src="./assets/badges/dotnet.png" alt="dotnet" />
-  <img src="./assets/badges/js.png" alt="js" />
-  <img src="./assets/badges/ts.png" alt="ts" />
-  <img src="./assets/badges/docker.png" alt="docker" />
-  <img src="./assets/badges/linux.png" alt="linux" />
-  <img src="./assets/badges/esp32.png" alt="esp32" />
-  <img src="./assets/badges/stm32.png" alt="stm32" />
-  <img src="./assets/badges/pytorch.png" alt="pytorch" />
-</p>
-
-| Backend | Frontend | Data & DevOps |
-| :--- | :--- | :--- |
-| `Python` · `C#/.NET` · `Node.js` | `TypeScript` · `React` · `Next.js` | `PostgreSQL` · `MongoDB` · `Docker` · `Linux` |
-| `FastAPI` · `NestJS` | `Vite` · `Web 3D` | `Redis` · `RabbitMQ` · `Git` |
-
-**Экспериментирую с:** `C/C++` · `ESP32` · `STM32` · `Machine learning`
+[Проекты](#избранные-проекты) · [Мой стек](#технологии) · [Медиа](#лаборатория) · [Активность](#активность)
 
 ## Избранные проекты
 
 <p align="center">
-  <a href="https://github.com/ogSulem/nameless."><img src="./assets/profile-nameless.svg" alt="Nameless — ANONYMOUS CHAT" width="320" /></a>
-  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos.svg" alt="LifeOS — PERSONAL AUTOMATION" width="320" /></a>
-  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse.svg" alt="Pulse — CONTENT AUTOMATION" width="320" /></a>
-  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy.svg" alt="NovoStroy — 3D & ENGINEERING" width="320" /></a>
-  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end.svg" alt="Start of End — GAME DEVELOPMENT" width="320" /></a>
-  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub.svg" alt="TrainingHub — BACKEND ARCHITECTURE" width="320" /></a>
+  <a href="https://github.com/ogSulem/nameless."><img src="./assets/profile-nameless.svg" alt="Nameless — Анонимный чат и матчмейкинг" width="390" /></a>
+  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos.svg" alt="LifeOS — Привычки, цели, заметки и аналитика" width="390" /></a>
+  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse.svg" alt="Pulse — Конвейер производства видео" width="390" /></a>
+  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy.svg" alt="NovoStroy — Конструктор каркасных домов" width="390" /></a>
+  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end.svg" alt="Start of End — Сюжетная киберпанк-игра" width="390" /></a>
+  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub.svg" alt="TrainingHub — Микросервисы и событийный backend" width="390" /></a>
 </p>
 
-- **[Nameless](https://github.com/ogSulem/nameless.)** — Анонимный Telegram-чат с Redis-матчмейкингом, асинхронной пересылкой сообщений и системой модерации.
-- **[LifeOS](https://github.com/ogSulem/LifeOS)** — Личный Telegram-ассистент для целей, привычек, заметок, планов и аналитики дня. Всё в одном обновляемом интерфейсе.
-- **[Pulse](https://github.com/ogSulem/pulse)** — Конвейер коротких видео: сценарии, рендер, публикация и аналитика. Не просто генератор, а проект автоматизации всего рабочего процесса.
-- **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — Интерактивный конструктор каркасных домов: 3D-модель, спецификация, оптимизация раскроя и смета.
-- **[Start of End](https://github.com/ogSulem/projects)** — Экспериментальная сюжетная браузерная игра в футуристическом мире с собственным сюжетом, персонажами и игровой концепцией.
-- **[TrainingHub](https://github.com/ogSulem/traininghub)** — Enterprise-MVP учебной платформы: API Gateway, событийная архитектура, PostgreSQL, Redis, RabbitMQ и Blazor.
+**Другие работы:** [EMZ View](https://github.com/ogSulem/EmzView) · [NeuroTrack](https://github.com/ogSulem/Focus) · [Nyton](https://github.com/ogSulem/ege-physics-bot) · [Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)
 
-**Ещё из моих работ:** [EMZ View](https://github.com/ogSulem/EmzView) (рекомендательные алгоритмы), [NeuroTrack](https://github.com/ogSulem/Focus) (аналитика продуктивности), [Nyton](https://github.com/ogSulem/ege-physics-bot) (ИИ-репетитор по физике), [Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools) (автоматизация почты).
+Часть разработок остаётся в приватных репозиториях.
 
-> Часть моих наиболее интересных разработок находится в приватных репозиториях. Здесь представлена открытая часть портфолио.
+<details>
+<summary><strong>Что внутри проектов</strong></summary>
 
-## Медиа и эксперименты
+- **[Nameless](https://github.com/ogSulem/nameless.)** — Анонимный поиск собеседников, асинхронная пересылка сообщений, Redis-матчмейкинг и модерация.
+- **[LifeOS](https://github.com/ogSulem/LifeOS)** — Планирование дня, цели, привычки, заметки и статистика в одном обновляемом интерфейсе Telegram.
+- **[Pulse](https://github.com/ogSulem/pulse)** — Платформа сценариев, рендера, публикации и аналитики коротких видео.
+- **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — 3D-модель каркасного дома, расчёт материалов, оптимизация раскроя, смета.
+- **[Start of End](https://github.com/ogSulem/projects)** — Экспериментальная браузерная игра с собственным вымышленным миром, сюжетом и персонажами.
+- **[TrainingHub](https://github.com/ogSulem/traininghub)** — Учебная enterprise-платформа: API Gateway, CQRS, RabbitMQ, Redis, PostgreSQL и Blazor.
 
-### Start of End · Мир игры
+</details>
+
+## Технологии
+
+**Backend** — `Python` · `C#/.NET` · `Node.js` · `FastAPI` · `NestJS`  
+**Web & 3D** — `TypeScript` · `React` · `Next.js` · `Vite`  
+**Data & infrastructure** — `PostgreSQL` · `MongoDB` · `Redis` · `RabbitMQ` · `Docker` · `Linux` · `Git`  
+**Эксперименты** — `C/C++` · `ESP32` · `STM32` · `PyTorch` · `ML`
+
+## Лаборатория
+
+**Как устроены идеи: Nameless и LifeOS**
+
+<p align="center"><img src="./assets/profile-bot-lab.svg" alt="Концептуальная схема анонимного чата и персонального помощника" width="100%" /></p>
+
+*Авторская визуализация сценариев, не скриншоты интерфейса.*
+
+**Start of End · Вымышленный цифровой мир**
 
 <a href="https://github.com/ogSulem/projects"><img src="https://raw.githubusercontent.com/ogSulem/projects/main/assets/digital_flow.png" alt="Концепт-арт цифрового мира Start of End" width="100%" /></a>
 
-*Концепт-арт вымышленного цифрового мира, не скриншот игрового процесса.*
+*Концепт-арт, не скриншот игрового процесса.*
 
 <details>
-<summary><strong>Pulse · примеры рендера вертикальных видео</strong></summary>
+<summary><strong>Pulse · примеры рендера</strong></summary>
 <br/>
 <p align="center">
   <a href="https://github.com/ogSulem/pulse"><img src="https://raw.githubusercontent.com/ogSulem/pulse/main/docs/media/scene-example.jpg" alt="Пример сцены, отрендеренной Pulse" width="180"/></a>
@@ -85,16 +74,10 @@
 </p>
 </details>
 
-### Nameless и LifeOS · как устроены идеи
-
-<p align="center"><img src="./assets/profile-bot-lab.svg" alt="Концептуальная схема Nameless: пользователь, поиск собеседника и чат; LifeOS: запись, план, обзор" width="100%" /></p>
-
-*Авторская визуализация двух сценариев, не скриншоты интерфейса.*
-
 ## Активность
 
 <p align="center"><img src="./assets/widget_snake.gif" alt="Анимированная карта GitHub contributions в виде змейки" width="100%" /></p>
 
 ---
 
-[Посмотреть все репозитории ↗](https://github.com/ogSulem?tab=repositories)
+<p align="center"><a href="https://github.com/ogSulem?tab=repositories"><strong>Все репозитории ↗</strong></a></p>
