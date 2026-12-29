@@ -1,39 +1,45 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Sulem — Backend, Automation, Embedded" width="100%" />
-</p>
-
+<p align="center"><img src="./assets/profile-header.svg" alt="Sulem — Software Developer" width="100%" /></p>
 <p align="right"><a href="./README.md">Русский ↗</a> · <strong>English</strong></p>
 
-## Hi, I'm Sulem 👋
+# Hi, I'm Sulem.
 
-I'm a software developer. I mostly build web services, bots and automation tools. I enjoy turning simple ideas into applications that are actually useful and pleasant to use.
+**Software developer from Kazan.** I like building things that live beyond a single screen: services, automation tools, web applications and the occasional game.
 
-In my spare time, I experiment with microcontrollers, machine learning and 3D graphics.
+I'm interested in the whole system: how the backend works, where the data goes, how the interface feels and how to get it running. That's why my repositories span .NET microservices, Python ML and 3D in the browser.
 
-## Selected projects
+### What I'm exploring
 
-<p align="center">
-  <a href="https://github.com/ogSulem/Focus"><img src="./assets/profile-neurotrack.svg" alt="NeuroTrack" width="320" /></a>
-  <a href="https://github.com/ogSulem/EmzView"><img src="./assets/profile-emz.svg" alt="EMZ View" width="320" /></a>
-  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos.svg" alt="LifeOS" width="320" /></a>
-  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy.svg" alt="NovoStroy" width="320" /></a>
-</p>
+- **Backend and architecture** — APIs, queues, databases, integrations and infrastructure.
+- **Automation and AI** — systems that take care of repetitive tasks, data processing and creative workflows.
+- **Product development** — from an idea to an interface, interactive graphics and a working application.
 
-- **[NeuroTrack](https://github.com/ogSulem/Focus)** — Task planning, habit tracking and productivity analytics.
-- **[EMZ View](https://github.com/ogSulem/EmzView)** — Hybrid movie and TV recommendations on the web and in Telegram.
-- **[LifeOS](https://github.com/ogSulem/LifeOS)** — A personal assistant for notes, goals, habits and daily planning.
-- **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — 3D timber-frame house designer, material estimates and cutting plans.
-- **[Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)** — a Python toolkit for working with Gmail and automating email workflows.
+Outside coding, I enjoy music and electronics. I like understanding how things work and trying to build them myself.
 
-### Technologies I work with
+## Tools
 
 | Backend | Frontend | Data & DevOps |
 | :--- | :--- | :--- |
 | `Python` · `C#/.NET` · `Node.js` | `TypeScript` · `React` · `Next.js` | `PostgreSQL` · `MongoDB` · `Docker` · `Linux` |
-| `FastAPI` · `NestJS` | `Vite` | `Git` · `GitHub Actions` |
+| `FastAPI` · `NestJS` | `Vite` · `Web 3D` | `Redis` · `RabbitMQ` · `Git` |
 
-**Exploring:** `C/C++` · `ESP32` · `STM32` · `ML` · `Web 3D`
+**Experimenting with:** `C/C++` · `ESP32` · `STM32` · `Machine learning`
+
+## Selected projects
+
+<p align="center">
+  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse.svg" alt="Pulse — CONTENT AUTOMATION" width="320" /></a>
+  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy.svg" alt="NovoStroy — 3D & ENGINEERING" width="320" /></a>
+  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end.svg" alt="Start of End — GAME DEVELOPMENT" width="320" /></a>
+  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub.svg" alt="TrainingHub — BACKEND ARCHITECTURE" width="320" /></a>
+</p>
+
+- **[Pulse](https://github.com/ogSulem/pulse)** — A short-video pipeline covering scripts, rendering, publishing and analytics. An experiment in automating an entire workflow.
+- **[NovoStroy](https://github.com/ogSulem/NovoStroy)** — An interactive timber-frame house designer with 3D models, material lists, cut optimization and estimates.
+- **[Start of End](https://github.com/ogSulem/projects)** — An experimental narrative browser game set in cyberpunk Kazan, with its own world, characters and game concept.
+- **[TrainingHub](https://github.com/ogSulem/traininghub)** — An enterprise-stack learning platform MVP with an API gateway, event-driven architecture, PostgreSQL, Redis, RabbitMQ and Blazor.
+
+**More of my work:** [EMZ View](https://github.com/ogSulem/EmzView) (recommendation algorithms), [NeuroTrack](https://github.com/ogSulem/Focus) (productivity analytics), [LifeOS](https://github.com/ogSulem/LifeOS) (personal assistant).
 
 ---
 
-[All repositories ↗](https://github.com/ogSulem?tab=repositories)
+[Browse all repositories ↗](https://github.com/ogSulem?tab=repositories)
