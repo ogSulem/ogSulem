@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
-    <img src="./assets/profile-header.svg" alt="Sulem — Software developer" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light-v2.svg" />
+    <img src="./assets/profile-header-v2.svg" alt="Sulem — Software developer" width="100%" />
   </picture>
 </p>
 
@@ -20,12 +20,12 @@ I enjoy figuring out the whole system: APIs, data, interface and deployment. In 
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/ogSulem/nameless."><img src="./assets/profile-nameless-en.svg" alt="Nameless — Anonymous chat &amp; matchmaking" width="390" /></a>
-  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos-en.svg" alt="LifeOS — Habits, goals, notes &amp; analytics" width="390" /></a>
-  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse-en.svg" alt="Pulse — Short-video production pipeline" width="390" /></a>
-  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy-en.svg" alt="NovoStroy — Timber-frame house designer" width="390" /></a>
-  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end-en.svg" alt="Start of End — Cyberpunk narrative game" width="390" /></a>
-  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub-en.svg" alt="TrainingHub — Event-driven backend architecture" width="390" /></a>
+  <a href="https://github.com/ogSulem/nameless."><img src="./assets/profile-nameless-en-v2.svg" alt="Nameless — Anonymous chat &amp; matchmaking" width="390" /></a>
+  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos-en-v2.svg" alt="LifeOS — Habits, goals, notes &amp; analytics" width="390" /></a>
+  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse-en-v2.svg" alt="Pulse — Short-video production pipeline" width="390" /></a>
+  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy-en-v2.svg" alt="NovoStroy — Timber-frame house designer" width="390" /></a>
+  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end-en-v2.svg" alt="Start of End — Cyberpunk narrative game" width="390" /></a>
+  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub-en-v2.svg" alt="TrainingHub — Event-driven backend architecture" width="390" /></a>
 </p>
 
 **More work:** [EMZ View](https://github.com/ogSulem/EmzView) · [NeuroTrack](https://github.com/ogSulem/Focus) · [Nyton](https://github.com/ogSulem/ege-physics-bot) · [Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)

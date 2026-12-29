@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
-    <img src="./assets/profile-header.svg" alt="Sulem — Software developer" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light-v2.svg" />
+    <img src="./assets/profile-header-v2.svg" alt="Sulem — Software developer" width="100%" />
   </picture>
 </p>
 
@@ -20,12 +20,12 @@
 ## Избранные проекты
 
 <p align="center">
-  <a href="https://github.com/ogSulem/nameless."><img src="./assets/profile-nameless.svg" alt="Nameless — Анонимный чат и матчмейкинг" width="390" /></a>
-  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos.svg" alt="LifeOS — Привычки, цели, заметки и аналитика" width="390" /></a>
-  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse.svg" alt="Pulse — Конвейер производства видео" width="390" /></a>
-  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy.svg" alt="NovoStroy — Конструктор каркасных домов" width="390" /></a>
-  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end.svg" alt="Start of End — Сюжетная киберпанк-игра" width="390" /></a>
-  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub.svg" alt="TrainingHub — Микросервисы и событийный backend" width="390" /></a>
+  <a href="https://github.com/ogSulem/nameless."><img src="./assets/profile-nameless-v2.svg" alt="Nameless — Анонимный чат и матчмейкинг" width="390" /></a>
+  <a href="https://github.com/ogSulem/LifeOS"><img src="./assets/profile-lifeos-v2.svg" alt="LifeOS — Привычки, цели, заметки и аналитика" width="390" /></a>
+  <a href="https://github.com/ogSulem/pulse"><img src="./assets/profile-pulse-v2.svg" alt="Pulse — Конвейер производства видео" width="390" /></a>
+  <a href="https://github.com/ogSulem/NovoStroy"><img src="./assets/profile-novostroy-v2.svg" alt="NovoStroy — Конструктор каркасных домов" width="390" /></a>
+  <a href="https://github.com/ogSulem/projects"><img src="./assets/profile-start-of-end-v2.svg" alt="Start of End — Сюжетная киберпанк-игра" width="390" /></a>
+  <a href="https://github.com/ogSulem/traininghub"><img src="./assets/profile-traininghub-v2.svg" alt="TrainingHub — Микросервисы и событийный backend" width="390" /></a>
 </p>
 
 **Другие работы:** [EMZ View](https://github.com/ogSulem/EmzView) · [NeuroTrack](https://github.com/ogSulem/Focus) · [Nyton](https://github.com/ogSulem/ege-physics-bot) · [Gmail API Tools](https://github.com/ogSulem/GmailAPI-Tools)
